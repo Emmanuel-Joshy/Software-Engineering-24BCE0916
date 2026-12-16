@@ -14,25 +14,39 @@ The **Hospital OPD Appointment System** (Project #5 from the BCSE301P lab projec
 ```text
 Software-Engineering-24BCE0916/
 ├── README.md
-├── data/
-│   ├── doctor_schedules_sample.csv
-│   └── opd_appointments_sample.csv
-└── docs/
-    ├── exp1-process-model.md        # Experiment 1 complete report
-    ├── exp1-decision-matrix.xlsx    # Weighted process model matrix & dataset sheets
-    ├── exp1-backlog.csv             # 12 initial user stories (GitHub Projects / Taiga ready)
-    ├── exp1-board.html              # Visual Kanban / FDD feature board
-    ├── Exp1_Report_24BCE0916.docx   # Formatted Word report with embedded screenshots
-    ├── Exp1_Report_24BCE0916.pdf    # Exported PDF report
-    └── screenshots/                 # Timestamped evidence screenshots
+├── experiment 1/
+│   ├── data/
+│   │   ├── doctor_schedules_sample.csv
+│   │   └── opd_appointments_sample.csv
+│   └── docs/
+│       ├── exp1-process-model.md        # Experiment 1 Markdown report
+│       ├── exp1-decision-matrix.xlsx    # Weighted process model matrix & dataset sheets
+│       ├── exp1-backlog.csv             # 12 initial user stories
+│       ├── exp1-board.html              # FDD Kanban board
+│       ├── Exp1_Report_24BCE0916.docx   # Experiment 1 Word report
+│       ├── Exp1_Report_24BCE0916.pdf    # Experiment 1 PDF report
+│       └── screenshots/                 # Experiment 1 timestamped screenshots
+└── experiment 2/
+    └── docs/
+        └── exp2-wbs/
+            ├── exp2-wbs-estimation.md           # Experiment 2 Markdown report
+            ├── wbs-product-based.drawio         # Product-based WBS (3 levels)
+            ├── wbs-process-based.drawio         # Process-based WBS
+            ├── wbs-geographic-based.drawio      # Geographic-based WBS (Vellore, Chennai, Cloud)
+            ├── wbs-role-based.drawio            # Role-based WBS
+            ├── wbs-dictionary.csv               # Full 14-work-package WBS dictionary
+            ├── wbs-dictionary.md                # Detailed WBS dictionary entries
+            ├── exp2-estimation-and-schedule.xlsx# Basic COCOMO, PERT & CPM workbook
+            ├── exp2-schedule.xml                # ProjectLibre-compatible MS Project XML
+            ├── exp2-gantt-schedule.pdf          # Exported Gantt & resource histogram PDF
+            ├── Exp1_Exp2_Report_24BCE0916.docx  # Combined Lab Report (Exp 1 + Exp 2)
+            ├── Exp1_Exp2_Report_24BCE0916.pdf   # Combined Lab Report PDF
+            └── screenshots/                     # Experiment 2 timestamped screenshots
 ```
-
-## Selected Process Model (Experiment 1)
-
-After evaluating six software process models (Waterfall, V-Model, Spiral, Unified Process, Kanban, and **Feature-Driven Development (FDD)**) across six weighted criteria, **Feature-Driven Development (FDD)** scored highest (**4.45 / 5.00**) and was selected as the team's process model, tailored with two-week feature iterations and mandatory design/code inspections.
 
 ## Experiment Index
 
 | Experiment | Title | Deliverable | Tag |
 |---|---|---|---|
-| Experiment 1 | Analysis and identification of suitable process models | [`docs/exp1-process-model.md`](docs/exp1-process-model.md) | `exp1-final` |
+| Experiment 1 | Analysis and identification of suitable process models | [`experiment 1/docs/exp1-process-model.md`](experiment%201/docs/exp1-process-model.md) | `exp1-final` |
+| Experiment 2 | Work breakdown structure and estimation | [`experiment 2/docs/exp2-wbs/exp2-wbs-estimation.md`](experiment%202/docs/exp2-wbs/exp2-wbs-estimation.md) | `exp2-final` |
