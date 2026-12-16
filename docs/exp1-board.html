@@ -1,0 +1,274 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hospital OPD Appointment System â€” Product Backlog Board</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: #f4f6f9;
+      color: #1f2937;
+      padding: 20px;
+    }
+    .topbar {
+      background: #1b2e5b;
+      color: #ffffff;
+      border-radius: 10px;
+      padding: 16px 22px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .topbar h1 { font-size: 18px; font-weight: 600; }
+    .topbar .sub { font-size: 12.5px; color: #cbd5e1; margin-top: 3px; }
+    .identity-pill {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.25);
+      border-radius: 8px;
+      padding: 8px 14px;
+      text-align: right;
+      font-size: 12.5px;
+      line-height: 1.5;
+    }
+    .identity-pill strong { color: #fde68a; }
+    .board {
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      gap: 14px;
+      align-items: start;
+    }
+    .col {
+      background: #e9eef5;
+      border-radius: 10px;
+      padding: 10px;
+      min-height: 920px;
+    }
+    .col-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #1e293b;
+      padding-bottom: 10px;
+      margin-bottom: 10px;
+      border-bottom: 2px solid #cbd5e1;
+    }
+    .count {
+      background: #ffffff;
+      color: #334155;
+      font-size: 11px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+    .card {
+      background: #ffffff;
+      border-radius: 7px;
+      padding: 8px 10px;
+      margin-bottom: 8px;
+      border-left: 4px solid #2563eb;
+      box-shadow: 0 1px 3px rgba(0,0,0,0.07);
+    }
+    .card.high { border-left-color: #dc2626; }
+    .card.med { border-left-color: #d97706; }
+    .card.low { border-left-color: #16a34a; }
+    .card.done { border-left-color: #059669; opacity: 0.95; }
+    .card-id {
+      font-size: 11px;
+      font-weight: 700;
+      color: #475569;
+      display: flex;
+      justify-content: space-between;
+      margin-bottom: 4px;
+    }
+    .pts {
+      background: #eff6ff;
+      color: #1d4ed8;
+      padding: 1px 6px;
+      border-radius: 4px;
+      font-size: 10.5px;
+    }
+    .card-title {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: #111827;
+      margin-bottom: 6px;
+      line-height: 1.35;
+    }
+    .tag {
+      display: inline-block;
+      font-size: 10.5px;
+      background: #f1f5f9;
+      color: #334155;
+      padding: 2px 6px;
+      border-radius: 4px;
+      margin-bottom: 5px;
+    }
+    .owner {
+      font-size: 11px;
+      color: #64748b;
+      margin-top: 3px;
+    }
+    .footer-bar {
+      margin-top: 14px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      color: #475569;
+      padding: 8px 12px;
+      background: #ffffff;
+      border-radius: 8px;
+      border: 1px solid #e2e8f0;
+    }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <div>
+      <h1>Hospital OPD Appointment System &mdash; Feature-Driven Development (FDD) Project Board</h1>
+      <div class="sub">BCSE301P Software Engineering Lab | Repo: https://github.com/Emmanuel-Joshy/Software-Engineering-24BCE0916</div>
+    </div>
+    <div class="identity-pill">
+      <div><strong>Emmanuel Joshy</strong> | Reg No: <strong>24BCE0916</strong></div>
+      <div id="ts">Date: 16 Dec 2026 21:08:46 IST</div>
+    </div>
+  </div>
+
+  <div class="board">
+    <div class="col">
+      <div class="col-header"><span>Backlog (Planned Features)</span><span class="count">8</span></div>
+      <div class="card high">
+        <div class="card-id"><span>US-03</span><span class="pts">5 pts</span></div>
+        <div class="card-title">Atomic OPD slot booking with concurrency lock</div>
+        <span class="tag">Scheduling &amp; Slot Control</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card high">
+        <div class="card-id"><span>US-04</span><span class="pts">3 pts</span></div>
+        <div class="card-title">Doctor weekly shift &amp; slot duration configuration</div>
+        <span class="tag">Scheduling &amp; Slot Control</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card high">
+        <div class="card-id"><span>US-05</span><span class="pts">5 pts</span></div>
+        <div class="card-title">Receptionist check-in &amp; token generation</div>
+        <span class="tag">OPD Token &amp; Queue</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card high">
+        <div class="card-id"><span>US-06</span><span class="pts">5 pts</span></div>
+        <div class="card-title">Live OPD token display board</div>
+        <span class="tag">OPD Token &amp; Queue</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card med">
+        <div class="card-id"><span>US-07</span><span class="pts">3 pts</span></div>
+        <div class="card-title">Walk-in registration &amp; priority override</div>
+        <span class="tag">OPD Token &amp; Queue</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card med">
+        <div class="card-id"><span>US-08</span><span class="pts">3 pts</span></div>
+        <div class="card-title">SMS confirmation &amp; no-show reminder trigger</div>
+        <span class="tag">Notification Gateway</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card high">
+        <div class="card-id"><span>US-09</span><span class="pts">5 pts</span></div>
+        <div class="card-title">Doctor consultation notes &amp; e-prescription entry</div>
+        <span class="tag">Consultation &amp; Pharmacy</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card med">
+        <div class="card-id"><span>US-10</span><span class="pts">3 pts</span></div>
+        <div class="card-title">Pharmacy prescription lookup &amp; dispensing status</div>
+        <span class="tag">Consultation &amp; Pharmacy</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="col-header"><span>Sprint / Feature Cycle</span><span class="count">3</span></div>
+      <div class="card high">
+        <div class="card-id"><span>US-01</span><span class="pts">3 pts</span></div>
+        <div class="card-title">Patient registration &amp; profile management</div>
+        <span class="tag">Patient Management</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card high">
+        <div class="card-id"><span>US-02</span><span class="pts">5 pts</span></div>
+        <div class="card-title">Search doctors by specialty &amp; open slots</div>
+        <span class="tag">Scheduling &amp; Slot Control</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card med">
+        <div class="card-id"><span>US-11</span><span class="pts">3 pts</span></div>
+        <div class="card-title">Doctor delay broadcast &amp; slot rescheduling</div>
+        <span class="tag">Notification Gateway</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="col-header"><span>In Progress</span><span class="count">2</span></div>
+      <div class="card med">
+        <div class="card-id"><span>US-12</span><span class="pts">2 pts</span></div>
+        <div class="card-title">Admin department setup &amp; OPD throughput summary</div>
+        <span class="tag">Admin &amp; Reporting</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card high">
+        <div class="card-id"><span>EXP-1D</span><span class="pts">3 pts</span></div>
+        <div class="card-title">Exp 1: Weighted process matrix &amp; FDD tailoring</div>
+        <span class="tag">Exp 1 Deliverable</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="col-header"><span>Review / Inspection</span><span class="count">1</span></div>
+      <div class="card high">
+        <div class="card-id"><span>EXP-1R</span><span class="pts">2 pts</span></div>
+        <div class="card-title">Exp 1: Final report verification &amp; git tag exp1-final</div>
+        <span class="tag">Exp 1 Deliverable</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+    </div>
+
+    <div class="col">
+      <div class="col-header"><span>Done</span><span class="count">3</span></div>
+      <div class="card done">
+        <div class="card-id"><span>EXP-1A</span><span class="pts">2 pts</span></div>
+        <div class="card-title">Select Project #5 &amp; define 6 actors/roles</div>
+        <span class="tag">Exp 1 Deliverable</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card done">
+        <div class="card-id"><span>EXP-1B</span><span class="pts">2 pts</span></div>
+        <div class="card-title">Compile Kaggle/data.gov.in OPD reference datasets</div>
+        <span class="tag">Exp 1 Deliverable</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+      <div class="card done">
+        <div class="card-id"><span>EXP-1C</span><span class="pts">3 pts</span></div>
+        <div class="card-title">Score 6 models in Excel weighted matrix (FDD wins: 4.45)</div>
+        <span class="tag">Exp 1 Deliverable</span>
+        <div class="owner">Owner: Emmanuel Joshy (24BCE0916)</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bar">
+    <span>Total Product Backlog Stories: 12 (US-01 to US-12) | Process Model: Feature-Driven Development (FDD)</span>
+    <span>Prepared by: Emmanuel Joshy (24BCE0916)</span>
+  </div>
+</body>
+</html>
+
+
+

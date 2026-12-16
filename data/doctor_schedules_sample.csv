@@ -1,0 +1,9 @@
+doctor_id,doctor_name,department,qualification,consultation_days,shift_start,shift_end,slot_minutes,max_walkin_buffer
+DOC-101,Dr. Arvind Menon,General Medicine,MD General Medicine,Mon-Sat,09:00,13:00,15,4
+DOC-102,Dr. Priya Krishnan,Pediatrics,MD Pediatrics,Mon-Fri,09:30,13:30,15,3
+DOC-103,Dr. Rajesh Nair,Orthopedics,MS Orthopedics,Mon-Sat,10:00,14:00,20,3
+DOC-104,Dr. Sneha Kulkarni,Dermatology,MD Dermatology,Tue-Sat,14:00,17:30,15,2
+DOC-105,Dr. Karthik Subramanian,Cardiology,DM Cardiology,Mon-Fri,10:00,13:00,20,2
+DOC-106,Dr. Meera Deshmukh,ENT,MS ENT,Mon-Sat,09:00,12:30,15,3
+DOC-107,Dr. Vivek Sharma,General Medicine,MD General Medicine,Mon-Fri,14:30,18:00,15,4
+DOC-108,Dr. Ananya Rao,Ophthalmology,MS Ophthalmology,Mon-Sat,09:30,13:00,15,2

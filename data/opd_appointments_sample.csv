@@ -1,0 +1,21 @@
+appointment_id,patient_id,age,gender,department,doctor_id,appointment_date,slot_time,booking_type,token_number,sms_sent,status,wait_minutes
+APT-1001,PAT-501,34,F,General Medicine,DOC-101,2026-12-16,09:00,Pre-booked,OPD-GM-01,Yes,Completed,8
+APT-1002,PAT-502,61,M,General Medicine,DOC-101,2026-12-16,09:15,Pre-booked,OPD-GM-02,Yes,Completed,12
+APT-1003,PAT-503,27,M,General Medicine,DOC-101,2026-12-16,09:30,Walk-in,OPD-GM-03,No,Completed,19
+APT-1004,PAT-504,45,F,General Medicine,DOC-101,2026-12-16,09:45,Pre-booked,OPD-GM-04,Yes,No-Show,0
+APT-1005,PAT-505,8,M,Pediatrics,DOC-102,2026-12-16,09:30,Pre-booked,OPD-PD-01,Yes,Completed,6
+APT-1006,PAT-506,5,F,Pediatrics,DOC-102,2026-12-16,09:45,Walk-in,OPD-PD-02,No,Completed,14
+APT-1007,PAT-507,52,M,Orthopedics,DOC-103,2026-12-16,10:00,Pre-booked,OPD-OR-01,Yes,Completed,11
+APT-1008,PAT-508,68,F,Orthopedics,DOC-103,2026-12-16,10:20,Pre-booked,OPD-OR-02,Yes,In-Consultation,15
+APT-1009,PAT-509,29,F,Dermatology,DOC-104,2026-12-16,14:00,Pre-booked,OPD-DM-01,Yes,Checked-in,10
+APT-1010,PAT-510,57,M,Cardiology,DOC-105,2026-12-16,10:00,Pre-booked,OPD-CD-01,Yes,Completed,9
+APT-1011,PAT-511,49,F,Cardiology,DOC-105,2026-12-16,10:20,Pre-booked,OPD-CD-02,No,No-Show,0
+APT-1012,PAT-512,31,M,ENT,DOC-106,2026-12-16,09:00,Pre-booked,OPD-EN-01,Yes,Completed,7
+APT-1013,PAT-513,22,F,ENT,DOC-106,2026-12-16,09:15,Walk-in,OPD-EN-02,No,Completed,18
+APT-1014,PAT-514,40,M,General Medicine,DOC-107,2026-12-16,14:30,Pre-booked,OPD-GM-05,Yes,Checked-in,5
+APT-1015,PAT-515,72,F,Ophthalmology,DOC-108,2026-12-16,09:30,Pre-booked,OPD-OP-01,Yes,Completed,13
+APT-1016,PAT-516,38,M,General Medicine,DOC-101,2026-12-16,10:00,Walk-in,OPD-GM-06,No,Completed,22
+APT-1017,PAT-517,11,M,Pediatrics,DOC-102,2026-12-16,10:00,Pre-booked,OPD-PD-03,Yes,Completed,9
+APT-1018,PAT-518,64,M,Cardiology,DOC-105,2026-12-16,10:40,Pre-booked,OPD-CD-03,Yes,Checked-in,14
+APT-1019,PAT-519,25,F,Dermatology,DOC-104,2026-12-16,14:15,Pre-booked,OPD-DM-02,No,No-Show,0
+APT-1020,PAT-520,55,F,Orthopedics,DOC-103,2026-12-16,10:40,Walk-in,OPD-OR-03,No,Waiting,21
