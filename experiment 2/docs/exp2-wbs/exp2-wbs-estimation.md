@@ -131,6 +131,23 @@ At the task level, **Three-Point PERT estimation** accounts for uncertainty usin
 ![PERT/CPM Network Diagram](screenshots/07-network-critical-path.png)
 *Figure 7: PERT/CPM network diagram highlighting the 39.33-day critical path and non-critical task floats.*
 
+### 6.5 Additional Verification Screenshots (Schedule, Dictionary, XML, and Repository)
+
+![Complete CPM Schedule in Excel](screenshots/08-schedule-cpm-excel.png)
+*Figure 8: Complete CPM forward/backward pass, slack values, milestones, and leveled resource assignments (`exp2-estimation-and-schedule.xlsx`).*
+
+![Complete 14-Row WBS Dictionary](screenshots/09-wbs-dictionary-csv.png)
+*Figure 9: Complete 14-work-package WBS dictionary (`wbs-dictionary.csv`) totaling 372 nominal hours.*
+
+![draw.io XML Source](screenshots/10-drawio-xml-source.png)
+*Figure 10: Standard draw.io `mxfile` XML source for `wbs-product-based.drawio`.*
+
+![ProjectLibre XML Source](screenshots/11-projectlibre-xml-structure.png)
+*Figure 11: ProjectLibre-compatible MS Project XML schedule (`exp2-schedule.xml`).*
+
+![Repository Verification](screenshots/12-exp2-git-repo-and-tag.png)
+*Figure 12: Repository verification showing `experiment 1` and `experiment 2` folders, commits, and tags.*
+
 ---
 
 ## 7. Consistency Check Against Earlier Experiments
